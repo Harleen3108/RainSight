@@ -1,0 +1,60 @@
+{
+  "app_name": "RainWatch",
+  "tagline": "Hyperlocal Flood Early Warning",
+  "nav": {
+    "home": "Home",
+    "map": "Flood Map",
+    "report": "Report Flooding",
+    "subscribe": "Alerts Subscription",
+    "admin": "Authority Portal"
+  },
+  "alert": {
+    "select_region": "Select your ward / region",
+    "auto_detect": "Auto-Detect My GPS",
+    "gps_locating": "Locating...",
+    "forecast_3h": "Next 3 Hours Rain",
+    "flood_depth": "Est. Flood Depth",
+    "confidence": "Confidence",
+    "why_alert_btn": "Why this alert?",
+    "why_alert_desc": "Transparency & Multi-Source Agreement",
+    "sources_agreed": "Sources in Agreement",
+    "key_factors": "Key Driving Factors",
+    "nearest_shelter": "Nearest Emergency Relief Shelter",
+    "shelter_cap": "Capacity",
+    "call_shelter": "Call Shelter",
+    "safety_steps": "Immediate Safety Steps",
+    "safe_route": "Move to higher ground and avoid low-lying underpasses.",
+    "emergency_call": "Emergency Helpline",
+    "saved_places": "Saved Places",
+    "add_place": "+ Add Place",
+    "no_saved_places": "No saved places yet. Save Home or Work for instant risk updates."
+  },
+  "report": {
+    "title": "Report Localized Flooding",
+    "subtitle": "Help your community & municipal teams track waterlogging in real-time.",
+    "water_level": "Water Level",
+    "level_ankle": "Ankle Deep (~10-15 cm)",
+    "level_knee": "Knee Deep (~40-50 cm)",
+    "level_waist": "Waist Deep or higher (>90 cm)",
+    "description": "Location description or street landmark",
+    "photo": "Upload Photo (Optional)",
+    "submit": "Submit Flood Report",
+    "submitting": "Submitting...",
+    "success": "Report submitted successfully! Thank you for alerting neighbors."
+  },
+  "subscribe": {
+    "title": "Subscribe to Emergency SMS Alerts",
+    "subtitle": "Receive free early warnings directly to your phone in your preferred language.",
+    "phone": "Phone Number",
+    "name": "Your Name (Optional)",
+    "channel": "Delivery Channel",
+    "submit": "Subscribe Free",
+    "success": "Subscribed successfully! You will receive localized warnings."
+  },
+  "levels": {
+    "0": "Normal Day / No Risk",
+    "1": "Rain Watch / Stay Alert",
+    "2": "Heavy Rain / Waterlogging Warning",
+    "3": "Critical Emergency / Evacuate"
+  }
+}

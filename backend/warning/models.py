@@ -91,6 +91,8 @@ class Observation(models.Model):
     # Data Quality & Provenance
     quality_flag = models.CharField(max_length=20, choices=QUALITY_FLAGS, default='nominal')
     is_simulated = models.BooleanField(default=False, help_text="Explicitly flags whether synthetic/demo data was used")
+    data_source = models.CharField(max_length=100, default='', blank=True, help_text="Named origin of this observation (e.g. 'Open-Meteo + Simulated Components')")
+    fetched_at = models.DateTimeField(null=True, blank=True, help_text="Timestamp when data was fetched from external API")
 
     class Meta:
         ordering = ['-timestamp']

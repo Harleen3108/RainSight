@@ -150,6 +150,12 @@ class CurrentAlertView(views.APIView):
                 'longitude': sh.longitude,
             }
 
+        # Latest observation for data-source labelling
+        latest_obs = selected_region.observations.order_by('-timestamp').first()
+        obs_data_source = latest_obs.data_source if latest_obs else ''
+        obs_is_simulated = latest_obs.is_simulated if latest_obs else True
+        obs_fetched_at = latest_obs.fetched_at if latest_obs else None
+
         return Response({
             'region': {
                 'id': selected_region.id,
@@ -176,6 +182,13 @@ class CurrentAlertView(views.APIView):
             },
             'why_this_alert': explanation,
             'nearest_shelter': nearest_shelter,
+            'data_provenance': {
+                'data_source': obs_data_source or ('Fallback Simulation' if obs_is_simulated else 'Open-Meteo'),
+                'is_live': not obs_is_simulated,
+                'fetched_at': obs_fetched_at,
+                'real_fields': ['gauge_rain_1h_mm', 'gauge_rain_24h_mm', 'humidity_pct', 'soil_moisture', 'nwp_rain_next_3h_mm'],
+                'simulated_fields': ['sat_rain_mm_hr', 'sat_cloud_top_temp_k', 'radar_dbz'],
+            },
         })
 
 

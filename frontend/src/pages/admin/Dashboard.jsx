@@ -96,7 +96,7 @@ export default function Dashboard() {
             <span className="p-1.5 bg-slate-900 text-amber-400 rounded-lg">
               <ShieldAlert className="w-5 h-5" />
             </span>
-            <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
+            <h1 className="text-xl sm:text-2xl font-display font-bold text-slate-900">
               Authority Flood Ops Command
             </h1>
           </div>
@@ -273,7 +273,7 @@ export default function Dashboard() {
           <div className="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
-                <h3 className="font-black text-lg text-slate-900">Broadcast Early Flood Warning</h3>
+                <h3 className="font-display font-bold text-lg text-slate-900">Broadcast Early Flood Warning</h3>
                 <p className="text-xs text-slate-500">Region: {selectedRegion.name}</p>
               </div>
               <button

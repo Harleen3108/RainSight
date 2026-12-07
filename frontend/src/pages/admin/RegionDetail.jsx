@@ -90,7 +90,7 @@ export default function RegionDetail() {
           <span className="text-xs uppercase font-extrabold text-slate-500 tracking-wider block">
             {region.district} District
           </span>
-          <h1 className="text-2xl font-black text-slate-900 tracking-tight">{region.name}</h1>
+          <h1 className="text-2xl font-display font-bold text-slate-900">{region.name}</h1>
           <p className="text-xs text-slate-500 mt-0.5">
             Centroid: {region.latitude.toFixed(4)}° N, {region.longitude.toFixed(4)}° E | Population: {region.population.toLocaleString()}
           </p>

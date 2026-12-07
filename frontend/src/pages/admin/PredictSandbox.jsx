@@ -72,7 +72,7 @@ export default function PredictSandbox() {
           <span className="p-2 bg-sky-100 text-sky-700 rounded-xl">
             <Sliders className="w-5 h-5" />
           </span>
-          <span>Manual Prediction & Stress-Testing Sandbox</span>
+          <span className="font-display">Manual Prediction & Stress-Testing Sandbox</span>
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 mt-1">
           Simulate hypothetical extreme storm scenarios across Radar, Rain Gauges, Satellite, and NWP forecasts.

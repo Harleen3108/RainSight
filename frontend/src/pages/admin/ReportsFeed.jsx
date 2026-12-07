@@ -59,7 +59,7 @@ export default function ReportsFeed() {
             <span className="p-2 bg-amber-100 text-amber-700 rounded-xl">
               <AlertCircle className="w-5 h-5" />
             </span>
-            <span>Citizen Flood Reports Feed</span>
+            <span className="font-display">Citizen Flood Reports Feed</span>
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
             Crowdsourced waterlogging reports with photos and GPS tags submitted by residents.

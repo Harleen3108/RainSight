@@ -1,0 +1,115 @@
+{
+  "app_name": "FloodSaathi",
+  "tagline": "Know before the water arrives.",
+
+  "nav": {
+    "how":        "How it works",
+    "features":   "Features",
+    "authorities":"For authorities",
+    "faq":        "FAQ",
+    "cta":        "Try the demo"
+  },
+
+  "hero": {
+    "badge":    "AI-Powered Flood Early Warning · Prototype",
+    "headline": "Know before the water arrives.",
+    "subtext":  "FloodSaathi combines satellite, radar, ground sensors and weather forecasts to predict street-level flooding — then tells you exactly what to do, in your language.",
+    "cta1":     "Try the demo →",
+    "cta2":     "How it works ↓",
+    "trust1":   "Street-level accuracy",
+    "trust2":   "English · हिंदी · ਪੰਜਾਬੀ",
+    "trust3":   "SMS fallback for basic phones",
+    "disclaimer":"Prototype · Uses demo data for some sources"
+  },
+
+  "problem": {
+    "label":   "The problem",
+    "heading": "Current flood warnings don't work for most people.",
+    "p1_title":"Too late",
+    "p1_body": "Warnings often arrive after flooding has already started. By then, moving vehicles or valuables is impossible.",
+    "p2_title":"Too vague",
+    "p2_body": "A district-level alert doesn't tell you whether your street will flood. Most people don't know what action to take.",
+    "p3_title":"Too technical",
+    "p3_body": "\"Orange alert, 65 mm expected\" means very little to someone standing outside their home in the rain."
+  },
+
+  "how": {
+    "label":   "How it works",
+    "heading": "From raw data to a simple action — in under 15 minutes.",
+    "s1_title":"Collect data",
+    "s1_body": "Satellite rain rate, Doppler radar, ground rain gauges, and NWP weather model forecasts are ingested every 15–30 minutes.",
+    "s2_title":"Fuse & predict",
+    "s2_body": "A Random Forest model blends all four sources and predicts rainfall for the next 3 hours, with a confidence score.",
+    "s3_title":"Estimate flooding",
+    "s3_body": "The SCS Curve Number hydrology model calculates expected street water depth based on terrain, slope, and drainage capacity.",
+    "s4_title":"Send a simple alert",
+    "s4_body": "A plain-language message is sent in your language via SMS, WhatsApp, or push — with one clear action to take.",
+    "sources_label": "Data sources fused by the AI engine"
+  },
+
+  "alerts": {
+    "label":   "Alert levels",
+    "heading": "Four clear levels. One clear action.",
+    "l0_name": "Normal",
+    "l0_msg":  "No flood risk. Normal day.",
+    "l1_name": "Watch",
+    "l1_msg":  "Rain likely. Stay aware. Avoid low-lying roads.",
+    "l2_name": "Warning",
+    "l2_msg":  "Heavy rain soon. Water may collect on streets. Move your vehicle to higher ground.",
+    "l3_name": "Critical",
+    "l3_msg":  "Flooding likely in about 2 hours. Move valuables upstairs. Avoid underpasses. Be ready to leave.",
+    "rain_label":"3 h rain",
+    "note": "Thresholds are based on IMD guidelines (simplified). Real thresholds may vary by terrain."
+  },
+
+  "features": {
+    "label":   "Features",
+    "heading": "Built for the people who need it most."
+  },
+
+  "auth": {
+    "label":   "For authorities",
+    "heading": "Tools for the people keeping communities safe.",
+    "b1_title":"Risk-ranked live list",
+    "b1_body": "Every monitored region ranked by current alert level, refreshed every 15–30 minutes. No manual scanning required.",
+    "b2_title":"One-click alert dispatch",
+    "b2_body": "Review a trilingual message preview, then broadcast to all subscribers in a region with a single button.",
+    "b3_title":"Citizen report feed",
+    "b3_body": "Ground-truth from residents — photos, water level, GPS. Verify or reject, and see confirmed reports on the live map.",
+    "b4_title":"Prediction history",
+    "b4_body": "Track model accuracy over time, download reports, and review which predictions matched observed outcomes."
+  },
+
+  "compare": {
+    "label":   "What makes us different",
+    "heading": "Plain-language warnings at street level — not just another alert.",
+    "col_feature": "Feature",
+    "col_them":    "Typical systems",
+    "col_us":      "FloodSaathi"
+  },
+
+  "tech": {
+    "label":   "Tech stack",
+    "heading": "Built with open-source tools."
+  },
+
+  "faq": {
+    "label":   "FAQ",
+    "heading": "Questions and answers."
+  },
+
+  "cta": {
+    "heading": "Ready to try it?",
+    "body":    "Open the demo app and see real-time flood risk for Punjab wards. No login required.",
+    "btn1":    "Open the demo app →",
+    "btn2":    "View source on GitHub",
+    "note":    "Demo uses simulated satellite and radar data where live feeds are unavailable."
+  },
+
+  "footer": {
+    "tagline":    "Hyperlocal AI flood early warning for citizens and authorities.",
+    "disclaimer": "Built as a college project · Demo data used for some sources · Not for official emergency use.",
+    "links_title":"Navigation",
+    "copy":       "© 2025 FloodSaathi"
+  }
+}

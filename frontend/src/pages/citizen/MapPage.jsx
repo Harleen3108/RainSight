@@ -11,7 +11,7 @@ export default function MapPage() {
     <div className="max-w-6xl mx-auto px-4 py-6 space-y-4 pb-24 md:pb-12">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div>
-          <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight flex items-center gap-2">
+          <h1 className="text-xl sm:text-2xl font-display font-bold text-slate-900 flex items-center gap-2">
             <span className="p-2 bg-sky-100 text-sky-700 rounded-xl">
               <Layers className="w-5 h-5" />
             </span>

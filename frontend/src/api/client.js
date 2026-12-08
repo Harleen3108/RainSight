@@ -1,4 +1,5 @@
-const API_BASE = '/api';
+// In production VITE_API_BASE = https://your-app.onrender.com/api
+const API_BASE = import.meta.env.VITE_API_BASE ?? '/api';
 
 export async function fetchCurrentAlert({ lat, lon, lang = 'en' } = {}) {
   const params = new URLSearchParams();
